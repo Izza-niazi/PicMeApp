@@ -1,0 +1,50 @@
+.location-bar,
+.name-bar {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 12px;
+  height: 51px;
+  padding: 0 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  gap: 8px;
+  width: 347px;
+}
+
+/* NEW: Border variant */
+.with-border {
+  border: 1px solid #d3d3d3;
+  box-shadow: none; /* remove shadow if using border */
+}
+
+.location-input,
+.name-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+}
+
+.divider {
+  height: 60%;
+  width: 1px;
+  background-color: #d3d3d3;
+}
+
+.clear-icon {
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 18px;
+  color: #151414;
+}
+
+@media (max-width: 480px) {
+  .location-bar,
+  .name-bar {
+    max-width: 400px;
+  }
+}

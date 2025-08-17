@@ -1,0 +1,79 @@
+/* Existing header styles */
+.header {
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  color: var(--secondary-color);
+  width: 100%;
+}
+
+.logo {
+  margin-left: 40px;
+  display: flex;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--secondary-color);  /* Keep text color the same */
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: opacity 0.3s ease-in-out;
+  background-color: transparent;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+.nav-item:hover {
+  opacity: 0.9;
+}
+
+/* ✅ Active Tab Styling */
+.nav-item.active {
+  /* No background color, we are only changing the icon */
+  color: var(--secondary-color);  /* Text color stays the same */
+}
+
+/* Icon color change when active/inactive */
+.active-icon {
+  fill: var(--primary-color);   /* Active icon color */
+}
+
+.inactive-icon {
+  fill: var(--secondary-color); /* Inactive icon color */
+}
+
+.nav-item svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Cleanup */
+.logo,
+.nav-links,
+.nav-item,
+.logo *,
+.nav-links *,
+.nav-item * {
+  background-color: transparent;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 488px) {
+  .logo {
+    display: none;
+  }
+
+  .header {
+    justify-content: center;
+  }
+}

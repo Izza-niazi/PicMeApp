@@ -1,0 +1,103 @@
+.pl-panel {
+  position: absolute;
+  top: 65%;
+  right: 40px;
+  transform: translateY(-50%);
+  z-index: 10000;
+  width: min(420px, 92vw);
+  max-width: 400px;
+  height: 101vh;
+  background: var(--secondary-color);
+  border-radius: 16px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  box-shadow: 0 20px 50px rgba(17,24,39,0.06), 0 6px 18px rgba(17,24,39,0.05);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  
+}
+
+.pl-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-self: center;
+
+}
+
+.pl-header { padding: 6px 2px 4px; }
+.pl-title  { margin: 0 0 6px; font-size: clamp(22px, 3vw, 26px); line-height: 1.1; }
+.pl-sub    { margin: 0; color: var(--gray200); font-size: 14px; }
+
+.pl-msg { margin: 8px 2px 10px; color: var(--gray200); }
+.pl-msg.error { color: var(--red); }
+
+.pl-list {
+  display: grid;
+  gap: 12px;
+  max-height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 6px;
+  -webkit-overflow-scrolling: touch;
+
+}
+
+.pl-list::-webkit-scrollbar { width: 4px; }
+.pl-list::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 1px; }
+.pl-list::-webkit-scrollbar-track { background: transparent; }
+
+
+.pl-close-btn {
+  position: absolute;
+  top: 5px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: var(--subheading-color);
+  cursor: pointer;
+  transition: color .2s ease;
+}
+.pl-close-btn:hover { color: #111827; }
+
+.pl-list.two-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;   
+      background-color: transparent;
+
+}
+
+.pl-card-wrap { display: flex; }
+
+.pl-card-wrap .photographer-card {
+  width: 100%;
+      background: var(--secondary-color);
+
+  height: 184px;                 /* force same height for every card */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;/* keep rating pinned near bottom */
+}
+
+/* clamp long specialty text so it doesn't grow the card */
+.pl-card-wrap .subtitle {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;         /* max 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.4em;             /* reserve space so short lines match */
+}
+
+/* safety: hide any legacy results-count & pseudo dividers */
+.pl-header .pl-title + p:not(.pl-sub),
+.pl-panel .results-count,
+.pl-panel [data-results-count],
+.pl-panel .result-count,
+.pl-panel .results,
+.pl-list::before,
+.pl-list::after {
+  display: none !important;
+  content: none !important;
+}

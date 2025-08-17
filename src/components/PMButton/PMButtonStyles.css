@@ -1,0 +1,68 @@
+.pm-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 24px;
+  transition: 0.3s ease;
+  outline: none;
+  border: 2px solid var(--primary-color);
+  background-color: transparent;
+  color: var(--primary-color);
+  width: 100%; 
+  max-width: 345px; 
+  height: 56px;
+  border-radius: 15px;
+}
+
+.pm-button.filled {
+  background-color: var(--primary-color);
+  color: var(--secondary-color); 
+  border: none;
+}
+
+.pm-button:hover {
+  opacity: 0.8}
+
+.pm-button .icon,
+.pm-button .icon * {
+  background-color: transparent ; 
+  color: inherit;
+  border: none;
+  box-shadow: none;
+}
+
+.pm-button .icon.left {
+  margin-right: 8px;
+  
+}
+
+.pm-button .icon.right {
+  margin-left: 8px;
+}
+
+.pm-button .label {
+  display: inline-block;
+  color: inherit;
+  background-color: transparent ; 
+  font-size: 16px;
+  font-weight: 500;
+
+}
+
+
+@media (max-width: 488px) {
+  .pm-button {
+    height: 48px;
+    font-size: 14px;
+  }
+  .pm-button .label {
+    font-size: 14px;
+}
+
+}
+
+
+
+
+

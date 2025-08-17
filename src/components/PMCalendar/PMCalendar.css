@@ -1,0 +1,307 @@
+/* Base Calendar Container */
+.pm-calendar-container {
+  font-family: 'Poppins', sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Title */
+.calendar-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+
+  text-align: center;
+}
+
+/* Date Selector */
+.date-selector-container {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  
+}
+
+.date-picker {
+  flex: 1;
+  background: var(--secondary-color);
+  padding: 1rem;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+
+}
+
+.date-picker:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.date-label {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.date-display {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  padding: 0.5rem 0;
+}
+
+/* Date Input Styling */
+.date-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #D1D3D4; /* Light gray border */
+  background-color: #F5F7FA;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Calendar Styling */
+.calendar-wrapper {
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.react-calendar {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+.react-calendar__navigation {
+  background-color: var(--primary-color);
+  height: 3rem;
+  margin-bottom: 0;
+}
+
+.react-calendar__navigation button {
+  color: white;
+  min-width: 44px;
+  background: none;
+  font-size: 1rem;
+}
+
+.react-calendar__navigation button:disabled {
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.react-calendar__navigation button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navigation-label {
+  font-weight: 600;
+  color: white;
+}
+
+.react-calendar__month-view__weekdays {
+  background-color: var(--background-light);
+  padding: 0.5rem 0;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+  padding: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none;
+  color: var(--gray200);
+}
+
+.react-calendar__tile {
+  max-width: 100%;
+  padding: 0.75rem 0.5rem;
+  background: none;
+  text-align: center;
+  line-height: 1;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.react-calendar__tile:enabled:hover {
+  background-color: var(--background-light);
+}
+
+.react-calendar__tile:disabled {
+  background-color: white;
+  color: var(--gray200);
+}
+
+/* Date States */
+.react-calendar__tile.available {
+  background-color: rgba(var(--essential-rgb), 0.1);
+  color: var(--essential-color);
+  font-weight: 500;
+}
+
+.react-calendar__tile.available:hover {
+  background-color: rgba(var(--essential-rgb), 0.2);
+}
+
+.react-calendar__tile.unavailable {
+  background-color: var(--background-light);
+  color: var(--gray200);
+  text-decoration: line-through;
+}
+
+.react-calendar__tile.selected-from,
+.react-calendar__tile.selected-to {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+  font-weight: 600;
+}
+
+.react-calendar__tile.in-range {
+  background-color: rgba(var(--primary-rgb), 0.1);
+  color: var(--primary-color);
+}
+
+.react-calendar__tile.hover-range {
+  background-color: rgba(var(--primary-rgb), 0.05);
+}
+
+/* Legend */
+.legend-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.legend-color {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 4px;
+}
+
+.legend-color.available {
+  background-color: var(--essential-color);
+}
+
+.legend-color.unavailable {
+  background-color: var(--gray200);
+}
+
+.legend-color.selected {
+  background-color: var(--primary-color);
+}
+
+/* Error Message */
+.error-message {
+  color: var(--error-color);
+  font-size: 0.875rem;
+  text-align: center;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background-color: rgba(var(--error-rgb), 0.1);
+  border-radius: 8px;
+}
+
+/* Button */
+.continue-button {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.continue-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .pm-calendar-container {
+    padding: 1.5rem;
+  }
+  
+  .date-selector-container {
+    flex-direction: column;
+  }
+  
+  .legend-container {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}
+/* Add these styles to your existing PMCalendar.css */
+
+/* Date Indicator Styles */
+.react-calendar__tile {
+  position: relative;
+}
+
+/* Small circle indicators */
+.react-calendar__tile::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25px;
+  height: 25px;
+  bottom: 7px;
+  border-radius: 50%;
+}
+
+/* Selected dates (blue circle) */
+.react-calendar__tile.selected-date::after {
+  background-color: var(--primary-color);
+}
+
+/* Unavailable dates (red circle) */
+.react-calendar__tile.unavailable-date::after {
+  background-color: var(--error-color);
+}
+
+/* In progress/upcoming dates (gray circle) */
+.react-calendar__tile.in-progress-date::after {
+  background-color: var(--gray200);
+}
+
+/* Legend colors */
+.legend-color.selected {
+  background-color: var(--primary-color);
+}
+
+.legend-color.unavailable {
+  background-color: var(--red);
+}
+
+.legend-color.in-progress {
+  background-color: var(--gray200);
+}
+
+/* Make sure the date number is still visible */
+.react-calendar__tile abbr {
+  position: relative;
+  z-index: 1;
+}

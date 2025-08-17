@@ -1,0 +1,19 @@
+.notFound-wrapper{
+    color: var(--gray-200);
+    text-align: center;
+    padding: 100px 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+ 
+  color: var(--primary-color);
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}

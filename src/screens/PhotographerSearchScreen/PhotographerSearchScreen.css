@@ -1,0 +1,29 @@
+.photographer-search-container {
+  padding: 30px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .map-section {
+    height: 70vh;
+  }
+}
+
+@media (max-width: 640px) {
+  .photographer-search-container {
+    padding: 12px 12px 20px;
+  }
+
+  .map-section {
+    height: calc(100vh - 56px); /* under a smaller header on mobile */
+    border-radius: 18px;
+  }
+
+
+}

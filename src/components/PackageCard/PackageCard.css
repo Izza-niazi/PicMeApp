@@ -1,0 +1,176 @@
+.package-card {
+  min-width: 320px;
+  min-height: 358px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  background-color: var(--primary-color);
+}
+
+.package-card:hover {
+  transform: scale(1.05);
+}
+
+.package-card-header {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: var(--secondary-color);
+  background-color: transparent;
+}
+
+.heading-style {
+  background-color: transparent;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.package-price {
+  font-size: 48px;
+  font-weight: 500;
+  color: var(--secondary-color);
+  margin: 10px 0;
+  background-color: transparent;
+}
+
+.package-description {
+  list-style-type: disc;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--secondary-color);
+  margin-bottom: 15px;
+  padding-left: 20px;
+  background-color: transparent;
+  text-align: left;
+}
+
+.package-description li {
+  margin-bottom: 8px;
+  background-color: transparent;
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: solid 2px var(--secondary-color);
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.continue-btn:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border-color: var(--secondary-color);
+}
+
+.continue-btn.selected {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border-color: var(--secondary-color);
+}
+
+.continue-btn.selected:hover {
+  background-color:var(--secondary-color);
+  color: var(--primary-color);
+  border-color: var(--secondary-color);
+}
+
+.package-card.large {
+  width: 500px;
+  height: 564px;
+  padding: 40px;
+}
+
+.package-card.large .package-description {
+  font-size: 20px;
+}
+
+
+.package-card:hover {
+  transform: none;
+}
+.package-card.large .package-card-header {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.package-card.large .package-price {
+  font-size: 60px;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.package-card.large .package-description li {
+  margin-bottom: 20px;
+}
+
+.package-card.small {
+  width: 300px;
+  height: auto;
+  padding: 20px;
+}
+
+@media (max-width: 640px) {
+  .package-card {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  
+.package-card.large {
+  max-width: 400px;
+  max-height: 464px;
+  padding: 40px;
+}
+
+}
+
+@media (max-width: 480px) {
+  .package-card {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+  }
+
+  .package-header {
+    font-size: 20px;
+  }
+
+  .package-price {
+    font-size: 24px;
+  }
+
+  .continue-btn {
+    font-size: 14px;
+  }
+
+  .package-card.large {
+  max-width: 300px;
+  max-height: 364px;
+  padding: 40px;
+}
+
+}
+.continue-btn.selected {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border-color: var(--secondary-color);
+  cursor: not-allowed; /* This makes sure the cursor shows the 'not-allowed' icon */
+}
+
+.continue-btn.selected:hover {
+  background-color: var(--secondary-color); /* Prevent hover effect */
+  color: var(--primary-color);
+  border-color: var(--secondary-color);
+}

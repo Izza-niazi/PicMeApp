@@ -1,0 +1,26 @@
+.pm-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 12px;
+}
+
+.pm-line {
+  flex: 1;
+  height: 1.5px;
+}
+
+.pm-line.left {
+  background: linear-gradient(to right, var(--primary-color) 80%, transparent 100%);
+}
+
+.pm-line.right {
+  background: linear-gradient(to left, var(--primary-color)  80%, transparent 100%);
+}
+
+.pm-text {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--gray300) ; 
+}

@@ -1,0 +1,38 @@
+.digit-box-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.digit-box-input {
+  width: 62px;
+  height: 60px;
+  font-size: 28px;
+  font-weight: 500;
+  text-align: center;
+  border: 2px solid var(--gray100);
+  border-radius: 12px;
+  outline: none;
+  color: var(--gray100);
+  transition: border 0.2s, color 0.2s;
+}
+
+.digit-box-input::placeholder {
+  color: var(--gray100);
+  font-size: 28px;
+  transition: color 0.2s;
+}
+
+.digit-box-input.focused {
+  border-color: var(--primary-color);
+}
+
+.digit-box-input.filled {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.digit-box-input.focused::placeholder {
+  color: transparent;
+}

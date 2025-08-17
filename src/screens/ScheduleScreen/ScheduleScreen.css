@@ -1,0 +1,73 @@
+/* Base Page Styling */
+.schedule-page {
+  background-color: var(--secondary-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Schedule Frame Styling */
+.schedule-frame {
+  width: 100%;
+  max-height: 100vh;
+  max-width: 1400px;
+  margin: 56px auto 56px;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.04);
+  padding: 30px;
+}
+
+/* Title Styling */
+.schedule-title {
+  text-align: center;
+  font-weight: 500;
+  font-size: 32px;
+  color: var(--subheading-color);
+  margin-bottom: 50px;
+  background-color: transparent;
+}
+
+/* Schedule Body */
+.schedule-body {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 80px;
+}
+
+.schedule-body section {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Package Card Container */
+.selected-package-section {
+  background: var(--secondary-color);
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  padding: 12px;
+}
+
+
+
+
+/* Loading and Error States */
+.schedule-loading,
+.schedule-error {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+}
+
+.schedule-error {
+  color: var(--red);
+}
+
+/* Responsive Styling */
+@media (max-width: 980px) {
+  .schedule-body {
+    grid-template-columns: 1fr;
+  }
+}

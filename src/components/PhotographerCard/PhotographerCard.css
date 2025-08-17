@@ -1,0 +1,78 @@
+.photographer-card {
+  --avatar: 64px;   
+  width: 184px;
+  min-height: 154px;
+  border-radius: 14px;
+  background: var(--secondary-color);
+  border: 1.02px solid rgba(228,223,223,.25);
+  box-shadow: 0 12px 40px rgba(18, 13, 38, 0.03); 
+  padding: 16px 14px 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  text-align: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.photographer-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 44px rgba(18,13,38,.10);
+}
+
+.avatar-wrap {
+  display: grid;
+  place-items: center;
+  margin-top: 6px;
+  margin-bottom: 8px;
+
+}
+
+.photographer-avatar {
+  width: var(--avatar);
+  height: var(--avatar);
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.photographer-card h3 {
+  margin: 2px 0 2px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--subheading-color);
+}
+
+.subtitle {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--gray200);
+}
+
+.rating-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+    margin-top: -13px; 
+  margin-bottom: 22px; 
+}
+
+
+
+.star {
+  width: 16px;
+  height: 16px;
+}
+
+.rating-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--subheading-color);
+}
+
+.reviews {
+  font-size: 14px;
+  color: var(--gray200);
+}
